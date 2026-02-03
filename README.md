@@ -8,7 +8,7 @@
 
 ## 📋 Overview
 
-**TuneCheck AI** is an intelligent audio analysis platform designed for producers and mixing engineers. Open-source and used along with Gemini API, the application judges your music track. Unlike standard spectrum analyzers, TuneCheck uses Machine Learning to listen to your track, compare it against a dataset of Billboard Top 100 hits, and provide actionable, timestamped feedback.
+**TuneCritic AI** is an intelligent audio analysis platform designed for producers and mixing engineers. Open-source and used along with Gemini API, the application judges your music track. Unlike standard spectrum analyzers, TuneCritic uses Machine Learning to listen to your track, compare it against a dataset of Billboard Top 100 hits, and provide actionable, timestamped feedback.
 
 It answers the ultimate question: *"Is this track ready for Spotify, or does it need more work?"*
 
